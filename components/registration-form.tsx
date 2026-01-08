@@ -245,7 +245,7 @@ export default function RegistrationForm({ representante }: RegistrationFormProp
 
       const data = await response.json()
 
-      if (data.existe === true) {
+      if (data && data.existe) {
         setWhatsappValid(true)
         checkFieldCompletion("cell", phone)
       } else {
